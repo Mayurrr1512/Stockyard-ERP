@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+TestResults/
+# Node
+node_modules/
+dist/
+dist-demo/
+.env
+.env.local
+# Editors
+.vs/
+.vscode/
+.idea/
+.DS_Store
